@@ -1,0 +1,27 @@
+{
+  "JOB_INFO_TABLE": [
+    { "PutRequest": { "Item": { "JobId": { "S": "1" }, "JobTitle": { "S": "Lawn Mowing" }, "JobDescription": { "S": "Mow front and backyard lawn with edging." }, "JobPrice": { "N": "45.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "2" }, "JobTitle": { "S": "Tree Trimming" }, "JobDescription": { "S": "Trim small to medium trees and dispose branches." }, "JobPrice": { "N": "120.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "3" }, "JobTitle": { "S": "Garden Cleanup" }, "JobDescription": { "S": "Remove weeds, leaves, and debris from garden beds." }, "JobPrice": { "N": "80.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "4" }, "JobTitle": { "S": "Fence Repair" }, "JobDescription": { "S": "Repair damaged wooden fence panels." }, "JobPrice": { "N": "150.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "5" }, "JobTitle": { "S": "IKEA Furniture Assembly" }, "JobDescription": { "S": "Assemble IKEA furniture including beds and desks." }, "JobPrice": { "N": "95.00" } } } },
+
+    { "PutRequest": { "Item": { "JobId": { "S": "6" }, "JobTitle": { "S": "Snow Removal" }, "JobDescription": { "S": "Clear snow from driveway and sidewalks." }, "JobPrice": { "N": "70.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "7" }, "JobTitle": { "S": "Mulching" }, "JobDescription": { "S": "Apply mulch to flower beds and trees." }, "JobPrice": { "N": "110.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "8" }, "JobTitle": { "S": "Leaf Removal" }, "JobDescription": { "S": "Collect and dispose of fallen leaves." }, "JobPrice": { "N": "60.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "9" }, "JobTitle": { "S": "Pressure Washing" }, "JobDescription": { "S": "Pressure wash driveway and walkways." }, "JobPrice": { "N": "130.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "10" }, "JobTitle": { "S": "Gutter Cleaning" }, "JobDescription": { "S": "Clean clogged gutters and downspouts." }, "JobPrice": { "N": "85.00" } } } },
+
+    { "PutRequest": { "Item": { "JobId": { "S": "11" }, "JobTitle": { "S": "Hedge Trimming" }, "JobDescription": { "S": "Trim and shape hedges around property." }, "JobPrice": { "N": "75.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "12" }, "JobTitle": { "S": "Sod Installation" }, "JobDescription": { "S": "Install fresh sod in designated areas." }, "JobPrice": { "N": "250.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "13" }, "JobTitle": { "S": "Weed Control" }, "JobDescription": { "S": "Apply weed control treatment to lawn." }, "JobPrice": { "N": "65.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "14" }, "JobTitle": { "S": "Deck Cleaning" }, "JobDescription": { "S": "Clean and wash wooden deck." }, "JobPrice": { "N": "140.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "15" }, "JobTitle": { "S": "Patio Setup" }, "JobDescription": { "S": "Arrange patio furniture and umbrellas." }, "JobPrice": { "N": "55.00" } } } },
+
+    { "PutRequest": { "Item": { "JobId": { "S": "16" }, "JobTitle": { "S": "Yard Waste Removal" }, "JobDescription": { "S": "Haul away yard waste and debris." }, "JobPrice": { "N": "90.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "17" }, "JobTitle": { "S": "Sprinkler Repair" }, "JobDescription": { "S": "Fix broken sprinkler heads and leaks." }, "JobPrice": { "N": "100.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "18" }, "JobTitle": { "S": "Soil Aeration" }, "JobDescription": { "S": "Aerate lawn soil to improve growth." }, "JobPrice": { "N": "115.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "19" }, "JobTitle": { "S": "Outdoor Lighting Setup" }, "JobDescription": { "S": "Install decorative outdoor lighting." }, "JobPrice": { "N": "160.00" } } } },
+    { "PutRequest": { "Item": { "JobId": { "S": "20" }, "JobTitle": { "S": "Seasonal Yard Prep" }, "JobDescription": { "S": "Prepare yard for upcoming season." }, "JobPrice": { "N": "105.00" } } } }
+  ]
+}
